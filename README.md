@@ -36,7 +36,7 @@ The endpoint is an in-process stub that can simulate failure and deduplicates ID
 - `lib/features/visits/application/` contains the repository and sync service.
 - `lib/features/visits/presentation/` contains screens and reusable widgets.
 
-Private screen state lives in Dart part files beside its screen, keeping each class in its own file while preserving library privacy.
+Each screen shares a file with its private state class. Reusable widgets have their own files.
 
 ## Verify
 
